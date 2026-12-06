@@ -1,4 +1,4 @@
-"""Vektor Scientific, a desktop calculator built with Python and Tk."""
+"""alihoseini.net, a desktop scientific calculator built with Python and Tk."""
 
 import tkinter as tk
 from tkinter import font
@@ -6,6 +6,7 @@ from tkinter import font
 from engine import CalculationError, MAX_EXPRESSION, checked, evaluate, format_result
 
 
+APP_NAME = "alihoseini.net"
 BACKGROUND = "#171f24"
 CASE = "#243037"
 LCD = "#d2e3bf"
@@ -50,7 +51,7 @@ class Calculator:
         self.history_draft = ""
         self.buttons = {}
 
-        root.title("Vektor Scientific")
+        root.title(APP_NAME)
         root.configure(bg=BACKGROUND)
         root.minsize(416, 626)
         root.geometry("444x666")
@@ -59,7 +60,7 @@ class Calculator:
 
         header = tk.Frame(case, bg=CASE)
         header.pack(fill="x", padx=20, pady=(13, 9))
-        tk.Label(header, text="Vektor", font=("Segoe UI", 22, "bold"), bg=CASE, fg=TEXT).pack(side="left")
+        tk.Label(header, text=APP_NAME, font=("Segoe UI", 22, "bold"), bg=CASE, fg=TEXT).pack(side="left")
         tk.Label(header, text="Scientific", font=("Segoe UI", 10), bg=CASE, fg=SOFT).pack(side="right")
 
         bezel = tk.Frame(case, bg="#111a1d", padx=5, pady=5)
